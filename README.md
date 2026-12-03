@@ -36,7 +36,7 @@ SVG générée (`assets/marbre.svg`), pas une photo.
 
 ### 1. Coordonnées — cherchez `À CONFIRMER` dans les fichiers
 
-Le téléphone (514 887-8877), l'adresse (415, rue Sainte-Hélène, Montréal) et les heures
+Le téléphone (514 887-8877), les adresses (415, rue Sainte-Hélène, Montréal ; 34, chemin de la Grande-Côte, Boisbriand) et les heures
 (lundi au vendredi, 9 h à 17 h) sont ceux fournis par le client. Restent à confirmer :
 
 | Élément | Valeur actuelle | Où |

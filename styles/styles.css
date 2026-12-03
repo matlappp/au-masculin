@@ -1390,6 +1390,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 	color: var(--text-dim);
 }
 .contact-block dd { margin: 8px 0 0; font-size: 1.02rem; }
+.contact-block dd + dd { margin-top: 14px; }
 .contact-block dd a:hover { color: var(--bronze); }
 
 /* ============================================================
